@@ -15,7 +15,7 @@
 
 <body>
     <div id="filterBlack">
-        <img src="img/closeWhite.png" alt="" id="closeFilter">
+        <img id="closeFilter" src="img/closeWhite.png" alt="">
     </div>
     <header>
         <div class="containerLogo">
@@ -29,14 +29,14 @@
             </div>
         </div>
     </header>
-    <nav>
+    <nav id="navDesk">
         <h1>Travelog</h1>
         <div class="containerNav">
-            <span id="navHome">Home</span>
-            <span id="navLikes">Curtidos</span>
-            <span id="navFav">Favoritos</span>
+            <span id="deskHome">Home</span>
+            <span id="deskLikes">Curtidos</span>
+            <span id="deskFav">Favoritos</span>
             <div class="containerFilter">
-                <span id="navHome">Filtro:</span>
+                <span id="deskHome">Filtro:</span>
                 <button id="filterDate">Data</button>
                 <button id="filterDate">Localização</button>
                 <div>
@@ -59,31 +59,181 @@
         </div>
     </nav>
     <main>
-        <div class="contianerInputMob">
-            <img src="img/search.png" alt="">
-            <input id="inputFollowerMob" type="text" autocomplete="off" placeholder="Seguindo">
-        </div>
-        <section id="containerLogs"></section>
-        <section id="containerFollower">
-            <div class="containerInputDesk">
+        <div class="containerSearchFollower">
+            <div class="containerInputMob">
                 <img src="img/search.png" alt="">
-                <input id="inputFollowerDesk" type="text" autocomplete="off" placeholder="Seguindo">
+                <input id="inputFollowerMob" type="text" autocomplete="off" placeholder="Seguindo">
+                <img id="closeInputMob" src="img/closeBlack.png" alt="">
             </div>
-            <div class="containerFollowerSearch"></div>
+            <div id="resultFollower"></div>
+        </div>
+        <section id="containerLogs">
+            <div class="log">
+                <div class="headerLog">
+                    <div class="profileLog">
+                        <img src="img/profile.png" alt="">
+                    </div>
+                    <span class="nameProfileLog">@edvanOalves</span>
+                </div>
+                <div class="backgroundImgLog">
+                    <div>
+                        <img class="arrowImgLogLeft" src="img/arrowWhite.png" alt="">
+                    </div>
+                    <img class="imgLog" src="./img/esfinge.jpg" alt="">
+                    <div>
+                        <img class="arrowImgLogRight" src="img/arrowWhite.png" alt="">
+                    </div>
+                </div>
+                <div class="footerLog">
+                    <div class="likesLog">
+                        <img src="img/likeDisable.png" alt="">
+                        <span class="numberLikes">123</span>
+                    </div>
+                    <div class="favLog">
+                        <img src="img/favDisable.png" alt="">
+                        <span class="numberFav">233</span>
+                    </div>
+                    <div class="containerLocationLog">
+                        <img src="img/location.png" alt="">
+                        <span class="locationLog">Xique-Xique - BA</span>
+                    </div>
+                </div>
+            </div>
+            <div class="log">
+                <div class="headerLog">
+                    <div class="profileLog">
+                        <img src="img/profile.png" alt="">
+                    </div>
+                    <span class="nameProfileLog">@edvanOalves</span>
+                </div>
+                <div class="backgroundImgLog">
+                    <div>
+                        <img class="arrowImgLogLeft" src="img/arrowWhite.png" alt="">
+                    </div>
+                    <img class="imgLog" src="./img/louvre.jpg" alt="">
+                    <div>
+                        <img class="arrowImgLogRight" src="img/arrowWhite.png" alt="">
+                    </div>
+                </div>
+                <div class="footerLog">
+                    <div class="likesLog">
+                        <img src="img/likeDisable.png" alt="">
+                        <span class="numberLikes">123</span>
+                    </div>
+                    <div class="favLog">
+                        <img src="img/favDisable.png" alt="">
+                        <span class="numberFav">233</span>
+                    </div>
+                    <div class="containerLocationLog">
+                        <img src="img/location.png" alt="">
+                        <span class="locationLog">Xique-Xique - BA</span>
+                    </div>
+                </div>
+            </div>
+            <div class="log">
+                <div class="headerLog">
+                    <div class="profileLog">
+                        <img src="img/profile.png" alt="">
+                    </div>
+                    <span class="nameProfileLog">@edvanOalves</span>
+                </div>
+                <div class="backgroundImgLog">
+                    <div>
+                        <img class="arrowImgLogLeft" src="img/arrowWhite.png" alt="">
+                    </div>
+                    <img class="imgLog" src="./img/monteFuji.jpg" alt="">
+                    <div>
+                        <img class="arrowImgLogRight" src="img/arrowWhite.png" alt="">
+                    </div>
+                </div>
+                <div class="footerLog">
+                    <div class="likesLog">
+                        <img src="img/likeDisable.png" alt="">
+                        <span class="numberLikes">123</span>
+                    </div>
+                    <div class="favLog">
+                        <img src="img/favDisable.png" alt="">
+                        <span class="numberFav">233</span>
+                    </div>
+                    <div class="containerLocationLog">
+                        <img src="img/location.png" alt="">
+                        <span class="locationLog">Xique-Xique - BA</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="sectionFollowersTerms">
+            <div class="containerTermsFooter">
+                <div class="containerFollowerSearch">
+                    <div class="containerInputDesk">
+                        <img src="img/search.png" alt="">
+                        <input id="inputFollowerDesk" type="text" autocomplete="off" placeholder="Seguindo">
+                    </div>
+                    <div class="containerFollowerList">
+                        <div class="follower">
+                            <div class="profileFollower">
+                                <img src="img/profile.png" alt="">
+                            </div>
+                            <span class="nameFollwoe">@gabrielLacerda</span>
+                        </div>
+                        <div class="follower">
+                            <div class="profileFollower">
+                                <img src="img/profile.png" alt="">
+                            </div>
+                            <span class="nameFollwoe">@gabrielLacerda</span>
+                        </div>
+                        <div class="follower">
+                            <div class="profileFollower">
+                                <img src="img/profile.png" alt="">
+                            </div>
+                            <span class="nameFollwoe">@gabrielLacerda</span>
+                        </div>
+                        <div class="follower">
+                            <div class="profileFollower">
+                                <img src="img/profile.png" alt="">
+                            </div>
+                            <span class="nameFollwoe">@gabrielLacerda</span>
+                        </div>
+                        <div class="follower">
+                            <div class="profileFollower">
+                                <img src="img/profile.png" alt="">
+                            </div>
+                            <span class="nameFollwoe">@gabrielLacerda</span>
+                        </div>
+                        <div class="follower">
+                            <div class="profileFollower">
+                                <img src="img/profile.png" alt="">
+                            </div>
+                            <span class="nameFollwoe">@gabrielLacerda</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="termsFooter">
+                    <div class="containerSpanFooter">
+                        <span>Terms of use</span>
+                        <span>Contact</span>
+                        <span>Developers</span>
+                    </div>
+                    <span>2025</span>
+                </div>
+            </div>
+            <div class="containerButtonNewSection">
+                <img src="img/plus.png" alt="">
+                <button id="newLogSection">Novo Log</button>
+            </div>
         </section>
     </main>
-    <div id="menuMain">
-        <span id="menuHome">Home</span>
-        <span id="menuLikes">Curtidos</span>
+    <nav id="navMob">
+        <span id="mobHome">Home</span>
+        <span id="mobLikes">Curtidos</span>
         <div>
-            <button>
+            <button id="newPost">
                 <img src="img/plusWhite.png" alt="">
             </button>
         </div>
-        <span id="menuFav">Favoritos</span>
-        <span id="menuFilter">Filtro</span>
-    </div>
-
+        <span id="mobFav">Favoritos</span>
+        <span id="mobFilter">Filtro</span>
+    </nav>
 </body>
 
 </html>
