@@ -136,6 +136,8 @@ buttonLogin.addEventListener('click', () => {
         }
     }
 
+    window.open(`home.html`, "_self")
+
 })
 
 buttonRegister.addEventListener('click', () => {
